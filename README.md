@@ -26,6 +26,18 @@ OVA RADAR is our lead-intelligence product for Moroccan agencies, currently in p
 
 Multi-tenant by design: each agency gets its own leads, messages, channels and quota. Built with TanStack Start and Supabase.
 
+## Selected service work
+
+Platforms and sites we built as technical services. We stand behind our engineering; each client's operation, business results and investment outcomes are their own.
+
+- **Bluzo (BLZ)**: token and presale smart contracts, token website, whitepaper and launch package for a crypto project, plus a game prototype delivered to test stage.
+- **Palm Store**: Telegram commerce bot with documented on-chain payment detection, a bilingual (Arabic/English) interface and a web admin dashboard.
+- **Binary-options trading platform**: backend and web frontend for a short-horizon trading product. The platform is in development, with the trading UI in progress, built for a client project that has not been publicly named.
+
+## Founder project contribution
+
+- **Pixora**: smart contract development for the Pixora platform, a separate venture by our founder, outside OVA MARCOM's client and product work.
+
 ## Selected engineering work
 
 Showcase repositories: architecture notes and standalone code examples. No production source, credentials, or configuration.
