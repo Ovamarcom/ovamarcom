@@ -30,7 +30,7 @@ Multi-tenant by design: each agency gets its own leads, messages, channels and q
 
 Platforms and sites we built as technical services. We stand behind our engineering; each client's operation, business results and investment outcomes are their own.
 
-- **Bluzo (BLZ)**: token and presale smart contracts, token website, whitepaper and launch package for a crypto project, plus a game prototype delivered to test stage.
+- **Bluzo (BLZ)**: token and presale smart contracts, token website, whitepaper and launch package for a crypto project, plus [Bluzo: Aurora Run](https://play.bluzo.live), a playable sled-racing game prototype delivered to test stage.
 - **Palm Store**: Telegram commerce bot with documented on-chain payment detection, a bilingual (Arabic/English) interface and a web admin dashboard.
 - **Binary-options trading platform**: backend and web frontend for a short-horizon trading product. The platform is in development, with the trading UI in progress, built for a client project that has not been publicly named.
 
