@@ -20,11 +20,17 @@
 - **Web3 and smart contracts**: on-chain integrations and dApp frontends.
 - **Data pipelines**: resilient collection, processing and delivery.
 
+## Our product: AI phone receptionist
+
+Answers the calls a small business misses: takes the caller's name, number and reason, reads them back once, and hands over the recording. Speaks Moroccan Darija today; the flow is language-independent.
+
+**Live demo:** [assistant.ovamarcom.tech/demo](https://assistant.ovamarcom.tech/demo) opens a call in the browser, no account. Repo: [ova-phone-agent](https://github.com/Ovamarcom/ova-phone-agent).
+
 ## Our product: OVA RADAR
 
 OVA RADAR is our lead-intelligence product for Moroccan agencies, currently in private access. It is designed to find local businesses that are strong offline and weak online (plenty of Google reviews, good ratings, no real website), score them so the best leads surface first, and draft a personalised first-contact message in Darija, Arabic or French.
 
-Multi-tenant by design: each agency gets its own leads, messages, channels and quota. Built with TanStack Start and Supabase.
+Multi-tenant by design: each agency gets its own leads, messages, channels and quota. Built with TanStack Start and Supabase. Public overview: [ova-radar-overview](https://github.com/Ovamarcom/ova-radar-overview).
 
 ## Selected service work
 
